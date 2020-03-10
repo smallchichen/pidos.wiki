@@ -127,5 +127,49 @@ Date:   Tue Mar 10 22:46:47 2020 +0800
      add Readme.txt
 </pre>
 
+## Fiveth step ： download project from github
+* https://progressbar.tw/posts/3<br>
+* 1.移動至你想放repo的路徑
+<pre>cd Desktop/Git_test</pre>
+* 2.下載專案 & 輸入指令
+<pre>點擊「clone or download」將裡面的網址</pre>
+<pre>$ git clone https://github.com/smallchichen/pidos.git
+Cloning into 'pidos'...
+remote: Enumerating objects: 16, done.
+remote: Counting objects: 100% (16/16), done.
+remote: Compressing objects: 100% (9/9), done.
+remote: Total 16 (delta 2), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (16/16), 3.70 KiB | 4.00 KiB/s, done.
+</pre>
+* 3.新增任何檔案(PushToGithub.txt ) & 查看新增那些檔案
+<pre>$ git status
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        PushToGithub.txt
+***
+***
+
+
+
+nothing added to commit but untracked files present (use "git add" to track)
+以查詢這個資料夾的變化(顯示查詢結果為紅色字體)</pre>
+* 4.
+<pre></pre>
+* 5.
+<pre></pre>
+
 ## 補充小技巧
-* 再用`*`後面url，再來下一段路接文字前，必須加`<br>`
+* 再用`*`後面url，再來下一段落文字前，必須加`<br>`
+
+***
+
+***
+
+***
+
+***
+
+***
