@@ -127,7 +127,7 @@ Date:   Tue Mar 10 22:46:47 2020 +0800
      add Readme.txt
 </pre>
 
-## Fiveth step ： download project from github
+## Fiveth step ： download project from github && pull project to localhost
 * https://progressbar.tw/posts/3<br>
 * 1.移動至你想放repo的路徑
 <pre>cd Desktop/Git_test</pre>
@@ -167,12 +167,26 @@ Changes to be committed:
 </pre>
 * 5.從本地端傳送(push)至遠端 輸入帳號密碼
 <pre>$ git push</pre>
-* 6.
-<pre></pre>
-* 7.
-<pre></pre>
-* 8.
-<pre></pre>
+* 6.遠端修改README.md檔並同步至本地端 隨便修改任何檔案
+<pre>隨便修改任何檔案
+點進commit記錄
+在遠端githut上面多了Update XXX檔案的記錄</pre>
+<pre>$ git pull
+remote: Enumerating objects: 5, done.
+remote: Counting objects: 100% (5/5), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (3/3), 692 bytes | 5.00 KiB/s, done.
+From https://github.com/smallchichen/pidos
+   e0e17c9..dcc0dd1  master     -> origin/master
+Updating e0e17c9..dcc0dd1
+Fast-forward
+ PushToGithub.txt | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+</pre>
 
 ## 補充小技巧
 * 再用`*`後面url，再來下一段落文字前，必須加`<br>`
+
+## 結語
+下班後，花3小時學習，如果有錯誤的地方，可以的話，告知小弟本人
