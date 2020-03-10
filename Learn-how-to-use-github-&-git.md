@@ -145,31 +145,34 @@ Unpacking objects: 100% (16/16), 3.70 KiB | 4.00 KiB/s, done.
 <pre>$ git status
 On branch master
 Your branch is up to date with 'origin/master'.
-
 Untracked files:
   (use "git add <file>..." to include in what will be committed)
         PushToGithub.txt
-***
-***
-
-
-
 nothing added to commit but untracked files present (use "git add" to track)
 以查詢這個資料夾的變化(顯示查詢結果為紅色字體)</pre>
-* 4.
+* 4.把新增檔案加入版本管理
+<pre>$ git add PushToGithub.txt
+$ git status
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   PushToGithub.txt
+</pre>
+<pre>$ git commit -m "add PushToGithub.txt"
+[master e0e17c9] add PushToGithub.txt
+ 1 file changed, 1 insertion(+)
+ create mode 100644 PushToGithub.txt
+</pre>
+* 5.從本地端傳送(push)至遠端 輸入帳號密碼
+<pre>$ git push</pre>
+* 6.
 <pre></pre>
-* 5.
+* 7.
+<pre></pre>
+* 8.
 <pre></pre>
 
 ## 補充小技巧
 * 再用`*`後面url，再來下一段落文字前，必須加`<br>`
-
-***
-
-***
-
-***
-
-***
-
-***
