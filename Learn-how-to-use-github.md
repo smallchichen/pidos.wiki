@@ -32,7 +32,9 @@ i can create branch and merge branch <br>
 Select Components → 最下面有一個的我沒有勾, Additional icons 底下的我有勾<br>
 choosing the default editor used by Git Select Components → Use Vim (the ubiquitos text editor) as Git's dafault editor <br>
 Adjusting your PATH enviroment → Use Git from Git Bash only <br>
+Git Bash的icon 點兩下後執行 <br>
 
+## Fourth step ： use Git Bash on window10
 
 ## 補充小技巧
 * 再用`*`後面url，再來下一段路接文字前，必須加`<br>`
