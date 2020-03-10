@@ -34,7 +34,98 @@ choosing the default editor used by Git Select Components → Use Vim (the ubiqu
 Adjusting your PATH enviroment → Use Git from Git Bash only <br>
 Git Bash的icon 點兩下後執行 <br>
 
-## Fourth step ： use Git Bash on window10
+## Fourth step ： use Git Bash on window10 (likely use linux)
+* 教學 https://obtuseitlearner.pixnet.net/blog/post/121911872
+<pre>$ pwd 
+如果想查詢自己在哪個目錄的話</pre>
+<pre>$ ls 
+列出資料夾底下所有的檔案</pre>
+<pre>$ clear 
+清空文字可以下</pre>
+<pre>$ cd Desktop 
+進入資料夾就是 cd XXX(比方進入桌面)</pre>
+<pre>覺得麻煩的話可以用 tab鍵 輔助 
+比方說 鍵入$ cd Desk 後按tab鍵, 他就會自動幫你補完成 $ cd  Desktop</pre>
+* 1.將資料夾初始化, 變成git Repo, 也就是git 的倉庫
+<pre> $ git init  </pre>
+* 2.將 Readme.txt 加入版本管理 (在你選的資料夾，建立一個Readme.txt的檔案)
+<pre>$ git add Readme.txt
+指令意義: 將Readme.txt "的改變" 加入版本管理</pre>
+<pre>$ git add -f --all 
+(指令意義: 將目前所在的資料夾裡 "所有的檔案" "的改變" 強制 加入版本管理)</pre>
+* 3.建立使用者跟信箱
+<pre>$ git config --global user.email "you@example.com"
+$ git config --global user.name "Your Name"
+</pre>
+* 4.執行指令
+<pre>上一步的git add 並不會直接寫入git 的記錄檔, 而是會被另外記錄起來.
+等到使用者(也就是你)下 git commit 後才會一次執行寫入所有的指令
+一般我們使用  $ git commit -m "<你想說的話>"
+ $ git commit -m " add Readme.txt"    </pre>
+* 5.更改Readme.txt內容 & 再次執行指令
+<pre>$ git add Readme.txt 或  $ git add -f --all 
+$ git commit -m "<你想說的話>" </pre>
+* 6.顯示過去紀錄
+<pre>$ git log
+commit 4016e5a5c57b2af1e28b51cd38da16b001589532 (HEAD -> master)
+Author: Your Name <you@example.com>
+Date:   Tue Mar 10 22:46:47 2020 +0800
+     add Readme.txt</pre>
+<pre>$ git show 後面加上前四碼(以上, 怕流水號相同可以打多一點)
+$ git show 2dc4
+commit 4016e5a5c57b2af1e28b51cd38da16b001589532 (HEAD -> master)
+Author: Your Name <you@example.com>
+Date:   Tue Mar 10 22:46:47 2020 +0800
+
+     add Readme.txt
+
+diff --git a/Readme.txt b/Readme.txt
+new file mode 100644
+index 0000000..7f6bb5c
+--- /dev/null
++++ b/Readme.txt
+@@ -0,0 +1,2 @@
++87
++HelloWorld
+\ No newline at end of file</pre>
+* 7.回到過去某一版
+<pre>$ git log
+commit 007582b409f95c175e02237ca1acde3f2869095e (HEAD -> master)
+Author: Your Name <you@example.com>
+Date:   Tue Mar 10 22:58:19 2020 +0800
+
+     add Readme.txt
+
+commit 4016e5a5c57b2af1e28b51cd38da16b001589532
+Author: Your Name <you@example.com>
+Date:   Tue Mar 10 22:46:47 2020 +0800
+
+     add Readme.txt</pre>
+<pre>$ git reset --hard <版號>
+$ git reset --hard 4016e5
+HEAD is now at 4016e5a  add Readme.txt
+</pre>
+* 8.回到未來的版本
+<pre>$ git reflog
+4016e5a (HEAD -> master) HEAD@{0}: reset: moving to 4016e5
+007582b HEAD@{1}: commit: add Readme.txt
+4016e5a (HEAD -> master) HEAD@{2}: commit (initial): add Readme.txt</pre>
+<pre>$ git reset --hard 007582b
+HEAD is now at 007582b  add Readme.txt
+</pre>
+<pre>$ git log
+commit 007582b409f95c175e02237ca1acde3f2869095e (HEAD -> master)
+Author: Your Name <you@example.com>
+Date:   Tue Mar 10 22:58:19 2020 +0800
+
+     add Readme.txt
+
+commit 4016e5a5c57b2af1e28b51cd38da16b001589532
+Author: Your Name <you@example.com>
+Date:   Tue Mar 10 22:46:47 2020 +0800
+
+     add Readme.txt
+</pre>
 
 ## 補充小技巧
 * 再用`*`後面url，再來下一段路接文字前，必須加`<br>`
